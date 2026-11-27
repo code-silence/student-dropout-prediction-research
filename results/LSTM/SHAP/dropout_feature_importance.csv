@@ -1,0 +1,16 @@
+Feature,Mean Absolute SHAP
+Curricular units 2nd sem (approved),0.14231514690390035
+Curricular units 1st sem (approved),0.06912665467566376
+Curricular units 2nd sem (grade),0.058391602741956324
+Curricular units 2nd sem (enrolled),0.03855152471956245
+Tuition fees up to date,0.0347083603476081
+Curricular units 1st sem (enrolled),0.03313599989297973
+Curricular units 1st sem (evaluations),0.017382542586700873
+Curricular units 2nd sem (evaluations),0.017222995300383192
+Age at enrollment,0.014154732530568148
+Scholarship holder,0.013684991669709266
+Application order,0.012498829871995253
+Gender,0.012310054490197501
+Debtor,0.011664779432521899
+Mother's qualification,0.011213366310686106
+Unemployment rate,0.01093554574109614
